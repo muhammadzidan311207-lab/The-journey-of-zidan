@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Journey of Zidan</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bezel"><div class="screen">
+
+<header>
+ <div class="logo">⚔️ THE JOURNEY<br><span>OF ZIDAN</span></div>
+ <nav id="nav" aria-label="Navigasi utama">
+  <button class="on" data-p="home">🏠 HOME</button>
+  <button data-p="portfolio">📁 PORTFOLIO</button>
+  <button data-p="skills">⭐ SKILLS</button>
+  <button data-p="quests">📖 QUESTS</button>
+  <button data-p="contact">✉️ CONTACT</button>
+ </nav>
+ <button class="gear" id="mute" aria-label="Suara aktif">⚙️</button>
+</header>
+
+<!-- HOME -->
+<main id="home" class="page on">
+<div class="grid">
+ <section class="col on" id="c-map">
+  <div class="box"><h2>WORLD MAP</h2>
+   <div class="map" id="map">
+    <button class="loc" style="left:17%;top:28%" data-m="Pixel Peak — gunung tempat aku menyimpan ide-ide besar. Belum ada proyek di sini."><i><img src="assets/images/peak.png" alt="" onerror="this.replaceWith('⛰️')"></i><b>Pixel Peak</b></button>
+    <button class="loc" style="left:46%;top:20%" data-m="Code Castle — kumpulan proyek coding: Deadline Buddy, Expense Tracker, dan lainnya."><i><img src="assets/images/castle.png" alt="" onerror="this.replaceWith('🏰')"></i><b>Code Castle</b></button>
+    <button class="loc" style="left:78%;top:43%" data-m="Creative Cave — tempat desain dan eksperimen visual."><i><img src="assets/images/cave.png" alt="" onerror="this.replaceWith('🕳️')"></i><b>Creative Cave</b></button>
+    <button class="loc on" style="left:20%;top:80%" data-m="Start Village — awal perjalananku. Selamat datang!"><i><img src="assets/images/village.png" alt="" onerror="this.replaceWith('🏘️')"></i><b>Start Village</b></button>
+    <button class="loc" style="left:70%;top:80%" data-m="Boss Tower — tantangan terbesar: proyek akhir. Masih dikunci!"><i><img src="assets/images/tower.png" alt="" onerror="this.replaceWith('🗼')"></i><b>Boss Tower</b></button>
+    <div class="hero" id="hero" style="left:20%;top:62%"><img src="assets/images/hero.png" alt="Zidan" onerror="this.replaceWith('🧑‍💻')"></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="col" id="c-about">
+  <div class="box"><h2>⭐ ABOUT ME</h2>
+   <div class="about">
+    <div class="frame"><img src="assets/images/zidan.jpg" alt="Foto Zidan" onerror="this.remove()">🙂</div>
+    <div>
+     <p>Hi, I’m <em>Zidan</em>!</p>
+     <p>An Informatics student at Universitas Islam Indonesia who is passionate about technology, programming, and continuous learning.</p>
+     <p>Currently exploring the world of software development, building small projects, and growing my skills.</p>
+    </div>
+   </div>
+   <div class="tag">&gt; Learn, Build, Explore, and Grow &lt;</div>
+  </div>
+  <div class="box"><h2>👪 ANAK DARI</h2>
+   <div class="fam">
+    <figure><div class="frame"><img src="assets/images/ayah.jpg" alt="Ayah" onerror="this.remove()">👨</div><figcaption>Alpizal (Ayah)</figcaption></figure>
+    <figure><div class="frame"><img src="assets/images/bunda.jpg" alt="Bunda" onerror="this.remove()">👩</div><figcaption>Hasmiwati (Bunda)</figcaption></figure>
+    <figure><div class="frame"><img src="assets/images/keluarga.jpg" alt="Keluarga" onerror="this.remove()">👨‍👩‍👦</div><figcaption>Keluarga Kami</figcaption></figure>
+   </div>
+   <div class="quote">“Behind every journey, there is a family.”</div>
+  </div>
+ </section>
+
+ <section class="col" id="c-stats">
+  <div class="box"><h2>🧍 CHARACTER STATS</h2>
+   <div class="stat-top">
+    <div class="frame">🧑‍🎓</div>
+    <div><div class="nm">Zidan<br>Lv. 21</div>
+     <div class="bar">❤️ HP<div><i style="width:90%;background:var(--red)"></i></div></div>
+     <div class="bar">💧 MP<div><i style="width:80%;background:var(--blue)"></i></div></div>
+    </div>
+   </div>
+   <p style="text-align:center;margin-top:8px">Class : Developer in Progress</p>
+   <ul class="skills">
+    <li><span>★</span>Python</li><li><span>★</span>Web Dev</li><li><span>★</span>Problem Solving</li><li><span>★</span>Teamwork</li>
+   </ul>
+   <button class="btn" id="bioBtn">LIHAT BIODATA</button>
+  </div>
+  <div class="box"><h2>📖 QUEST LOG</h2>
+   <ul class="quests" id="questlist">
+    <li class="done"><span class="chk"></span>Build Personal Expense Tracker</li>
+    <li class="done"><span class="chk"></span>Learn Web Development</li>
+    <li><span class="chk"></span>Improve English</li>
+    <li><span class="chk"></span>Finish Portfolio Website</li>
+   </ul>
+  </div>
+ </section>
+</div>
+<div class="box dialog"><span class="av">🧑‍💻</span><p id="say"></p></div>
+<div class="tabs" id="tabs">
+ <button class="on" data-c="c-map">🗺️ MAP</button><button data-c="c-about">👤 ABOUT</button><button data-c="c-stats">📊 STATS</button>
+</div>
+</main>
+
+<!-- Halaman lain -->
+<section id="portfolio" class="page"><div class="box"><h2>📁 PORTFOLIO</h2><div class="cards">
+ <article class="card"><h3>Deadline Buddy</h3><p>Web pengingat tugas untuk mahasiswa.</p><span style="color:var(--goldl)">HTML · CSS · JS</span><a class="btn" href="#">LIHAT</a></article>
+ <article class="card"><h3>Expense Tracker</h3><p>Pencatat pengeluaran pribadi.</p><span style="color:var(--goldl)">Python</span><a class="btn" href="#">LIHAT</a></article>
+ <article class="card"><h3>The Journey of Zidan</h3><p>Portofolio bertema game RPG ini.</p><span style="color:var(--goldl)">HTML · CSS · JS</span><a class="btn" href="#">LIHAT</a></article>
+</div></div></section>
+<section id="skills" class="page"><div class="box"><h2>⭐ SKILLS</h2>
+ <div class="sk">Python<div class="bar"><div><i style="width:60%;background:var(--green)"></i></div></div></div>
+ <div class="sk">Web Dev<div class="bar"><div><i style="width:50%;background:var(--green)"></i></div></div></div>
+ <div class="sk">Problem Solving<div class="bar"><div><i style="width:55%;background:var(--green)"></i></div></div></div>
+ <div class="sk">Teamwork<div class="bar"><div><i style="width:70%;background:var(--green)"></i></div></div></div>
+</div></section>
+<section id="quests" class="page"><div class="box"><h2>📖 QUESTS</h2><ul class="quests">
+ <li class="done"><span class="chk"></span>Build Personal Expense Tracker</li>
+ <li class="done"><span class="chk"></span>Learn Web Development</li>
+ <li><span class="chk"></span>Improve English</li>
+ <li><span class="chk"></span>Finish Portfolio Website</li></ul></div></section>
+<section id="contact" class="page"><div class="box"><h2>✉️ CONTACT</h2><ul class="links">
+ <li>📧 <a href="mailto:muhammadzidan311207@gmail.com">muhammadzidan311207@gmail.com</a></li>
+ <li>💻 <a href="https://github.com/muhammadzidan311207-lab" target="_blank" rel="noopener">GitHub</a></li>
+ <li>📸 <a href="https://www.instagram.com/zidanalfiananda" target="_blank" rel="noopener">Instagram</a></li></ul></div></section>
+
+</div></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Biodata Zidan">
+ <div class="box"><button class="close" id="closeBio" aria-label="Tutup">X</button>
+  <h2>BIODATA KARAKTER</h2>
+  <dl>
+   <dt>Nama</dt><dd>Muhammad Zidan Alfi Ananda</dd>
+   <dt>Tgl Lahir</dt><dd>31 Desember 2007</dd>
+   <dt>Anak ke</dt><dd>3 dari 3 bersaudara</dd>
+   <dt>Domisili</dt><dd>Jogja</dd>
+   <dt>Asal</dt><dd>Pekanbaru, Riau</dd>
+   <dt>Kampus</dt><dd>Informatika, Universitas Islam Indonesia</dd>
+   <dt>Alumni</dt><dd>SMAN 2 Kuantan Singingi</dd>
+   <dt>Hobi</dt><dd>Ngoding, main game, baca komik</dd>
+   <dt>Sosmed</dt><dd><a href="https://github.com/muhammadzidan311207-lab" target="_blank" rel="noopener" style="color:var(--goldl)">GitHub</a> · <a href="https://www.instagram.com/zidanalfiananda" target="_blank" rel="noopener" style="color:var(--goldl)">Instagram</a></dd>
+  </dl>
+ </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
